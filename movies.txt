@@ -1,2 +1,3 @@
 doomsday
 iron man
+thor
